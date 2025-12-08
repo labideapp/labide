@@ -73,7 +73,7 @@ lab integrates directly with AI coding assistants (OpenAI Codex, Anthropic Claud
 
 ### Requirements
 - iOS 17.0+ / iPadOS 17.0+
-- SSH access to a remote server
+- SSH access to a remote server (**macOS** or **Linux**; Windows is not currently supported)
 - (Optional) AI CLI tools installed on your server for AI assistant features
 
 ### Installation

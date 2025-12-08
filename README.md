@@ -34,7 +34,7 @@
 - **Persistent sessions** that survive app backgrounding
 
 ### 📝 Code Editor
-- **VS Code-style syntax highlighting** for 100+ languages
+- **VS Code-style syntax highlighting** for 100+ languages (soon)
 - **File browser** with create, edit, delete, and rename operations
 - **Quick navigation** through project structure
 - **Remote file management** directly on your server
